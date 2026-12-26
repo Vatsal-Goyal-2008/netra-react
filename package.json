@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://Vatsal-Goyal-2008.github.io/hello-world-app/",
+  "homepage": "https://vatsal-goyal-2008.github.io/netra-react/",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
